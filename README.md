@@ -36,35 +36,3 @@ py -3 main.py
 
 ### Memory
 Design decisions and high-level notes are kept in the `memory/` folder to maintain continuity and context across iterations.
-
-### Version Control
-This project is version controlled with Git and hosted on GitHub:
-- **Repository**: https://github.com/trev2hi/SyncCheck.git
-- **Default branch**: `main`
-
-#### Common Git Commands
-```bash
-# Check status
-git status
-
-# Stage changes
-git add .
-
-# Commit changes
-git commit -m "Description of changes"
-
-# Push to GitHub
-git push
-
-# Pull latest changes
-git pull
-```
-
-#### Important Notes for AI Agents
-- The repository uses GitHub for version control
-- Always commit meaningful changes with descriptive commit messages
-- The `settings.json` file is excluded from version control (contains user-specific paths)
-- Python cache files (`__pycache__/`) are also excluded via `.gitignore`
-
-
-
